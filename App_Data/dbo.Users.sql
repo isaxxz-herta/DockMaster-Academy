@@ -1,0 +1,11 @@
+﻿CREATE TABLE [dbo].[Users]
+(
+	[UserID] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [FullName] NVARCHAR(50) NOT NULL, 
+    [Email] NVARCHAR(50) NOT NULL, 
+    [Password] NVARCHAR(50) NOT NULL, 
+	[PhoneNumber] NVARCHAR(50) NULL,
+	[ProfileImage] NVARCHAR(50) NULL,
+    [CreatedDate] DATETIME NOT NULL DEFAULT GETDATE(), 
+    [RoleID] INT NOT NULL
+)

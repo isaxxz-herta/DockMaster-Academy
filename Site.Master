@@ -1,0 +1,187 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="WAPPG30Assignment.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head runat="server">
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title><%: Page.Title %> - DockMaster Academy</title>
+
+    <webopt:BundleReference runat="server" Path="~/Content/css" />
+
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+    <link href="/CSS/style.css" rel="stylesheet" type="text/css" />
+
+</head>
+
+<body>
+
+    <form runat="server">
+
+        <asp:ScriptManager runat="server">
+
+            <Scripts>
+
+                <asp:ScriptReference Name="MsAjaxBundle" />
+                <asp:ScriptReference Name="jquery" />
+                <asp:ScriptReference Name="bootstrap" />
+
+            </Scripts>
+
+        </asp:ScriptManager>
+
+        <header class="main-header">
+
+            <nav class="custom-navbar">
+
+                <div class="nav-container">
+
+                    <div class="nav-left">
+
+                        <a runat="server" href="~/Public/Home.aspx" class="logo-section">
+
+                            <img 
+                                src="/Images/DOCKMASTERLOGO.png" 
+                                alt="DockMaster Logo"
+                                class="logo-image" />
+
+                            <span class="logo-text">
+                                DockMaster Academy
+                            </span>
+
+                        </a>
+
+                        <ul class="nav-links">
+
+                            <li>
+                                <a runat="server" href="~/Public/Home.aspx">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li>
+                                <a runat="server" href="~/Public/About.aspx">
+                                    About
+                                </a>
+                            </li>
+
+                            <li>
+                                <a runat="server" href="~/Public/Courses.aspx">
+                                    Courses
+                                </a>
+                            </li>
+
+                            <li>
+                                <a runat="server" href="~/Public/Support.aspx">
+                                    Support
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="nav-right">
+
+                        <ul class="nav-links">
+
+                            <li runat="server" id="liLogin">
+                                <a href="/Public/Login.aspx">
+                                    Login
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liRegister">
+                                <a href="/Public/Register.aspx">
+                                    Register
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liAdminLogin">
+                                <a href="/Admin/AdminLogin.aspx">
+                                    Admin Login
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liDashboard" visible="false">
+                                <a href="/Member/MemberDashboard.aspx">
+                                    Dashboard
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liMyCourses" visible="false">
+                                <a href="/Member/MyCourses.aspx">
+                                    My Courses
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liCertificates" visible="false">
+                                <a href="/Member/Certificates.aspx">
+                                    Certificates
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liAchievements" visible="false">
+                                <a href="/Member/Achievements.aspx">
+                                    Achievements
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liProfile" visible="false">
+                                <a href="/Member/Profile.aspx">
+                                    Profile
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liAdminDashboard" visible="false">
+                                <a href="/Admin/AdminDashboard.aspx">
+                                    Admin Dashboard
+                                </a>
+                            </li>
+
+                            <li runat="server" id="liLogout" visible="false">
+                                <a href="/Public/Logout.aspx">
+                                    Logout
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </header>
+
+        <main class="main-content">
+
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+
+        </main>
+
+        <footer class="main-footer">
+
+            <div class="footer-container">
+
+                <p>
+                    &copy; <%: DateTime.Now.Year %> DockMaster Academy Learning Management System
+                </p>
+
+            </div>
+
+        </footer>
+
+    </form>
+
+</body>
+
+</html>

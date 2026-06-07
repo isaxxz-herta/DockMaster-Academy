@@ -1,0 +1,4 @@
+﻿ALTER TABLE Lessons
+ADD CONSTRAINT FK_Lessons_Courses
+FOREIGN KEY (CourseID)
+REFERENCES Courses(CourseID);
