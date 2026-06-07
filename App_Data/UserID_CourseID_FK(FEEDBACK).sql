@@ -1,0 +1,9 @@
+﻿ALTER TABLE Feedback
+ADD CONSTRAINT FK_Feedback_Users
+FOREIGN KEY (UserID)
+REFERENCES Users(UserID);
+
+ALTER TABLE Feedback
+ADD CONSTRAINT FK_Feedback_Courses
+FOREIGN KEY (CourseID)
+REFERENCES Courses(CourseID);

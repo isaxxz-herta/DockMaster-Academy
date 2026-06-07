@@ -1,0 +1,4 @@
+﻿ALTER TABLE Achievements
+ADD CONSTRAINT FK_Achievements_Users
+FOREIGN KEY (UserID)
+REFERENCES Users(UserID);
